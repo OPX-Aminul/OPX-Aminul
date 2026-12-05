@@ -1,18 +1,18 @@
 <!-- Generated live from GitHub API. Do not edit by hand. -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/banner.svg?v=1796409018" width="100%" alt="OPX-Aminul banner"/>
+  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/banner.svg?v=1796433989" width="100%" alt="OPX-Aminul banner"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/OPX-Aminul"><img src="https://komarev.com/ghpvc/?username=OPX-Aminul&style=for-the-badge&color=00e5ff&label=PROFILE+VIEWS" alt="Profile views"/></a>
-  <a href="https://github.com/OPX-Aminul?tab=followers"><img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/followers.svg?v=1796409018" alt="Followers"/></a>
-  <a href="https://github.com/OPX-Aminul?tab=repositories"><img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/stars.svg?v=1796409018" alt="Stars"/></a>
+  <a href="https://github.com/OPX-Aminul?tab=followers"><img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/followers.svg?v=1796433989" alt="Followers"/></a>
+  <a href="https://github.com/OPX-Aminul?tab=repositories"><img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/stars.svg?v=1796433989" alt="Stars"/></a>
   <a href="https://opaminulff.vercel.app/"><img src="https://img.shields.io/badge/Website-opaminulff-00e5ff?style=for-the-badge" alt="Website"/></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/divider.svg?v=1796409018" width="100%" alt="divider"/>
+  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/divider.svg?v=1796433989" width="100%" alt="divider"/>
 </p>
 
 ---
@@ -20,11 +20,11 @@
 ## About
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/terminal.svg?v=1796409018" width="100%" alt="whoami terminal"/>
+  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/terminal.svg?v=1796433989" width="100%" alt="whoami terminal"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/ticker.svg?v=1796409018" width="100%" alt="skills ticker"/>
+  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/ticker.svg?v=1796433989" width="100%" alt="skills ticker"/>
 </p>
 
 I build mobile and wireless security tools — from Android pentest suites to WPS research frameworks.
@@ -34,13 +34,14 @@ I build mobile and wireless security tools — from Android pentest suites to WP
 - **Open source** — ship usable tools, not just writeups
 - **Location** — Bangladesh · currently building [OPX-Demon](https://github.com/OPX-Aminul/OPX-Demon)
 
-Live snapshot: **6** followers · **1** following · **14** stars · synced `2026-12-04 18:30 UTC`
+Live snapshot: **6** followers · **1** following · **14** stars · synced `2026-12-05 01:26 UTC`
 
 ---
 
 ## Achievements
 
 <p align="center">
+  <a href="https://github.com/OPX-Aminul?tab=achievements"><img src="https://img.shields.io/badge/Pair_Extraordinaire-unlocked-f9a825?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire"/></a>
   <a href="https://github.com/OPX-Aminul?tab=achievements"><img src="https://img.shields.io/badge/Pull_Shark-unlocked-00ffa3?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark"/></a>
   <a href="https://github.com/OPX-Aminul?tab=achievements"><img src="https://img.shields.io/badge/Galaxy_Brain-unlocked-7c4dff?style=for-the-badge&logo=github&logoColor=white" alt="Galaxy Brain"/></a>
   <a href="https://github.com/OPX-Aminul?tab=achievements"><img src="https://img.shields.io/badge/YOLO-unlocked-ff5470?style=for-the-badge&logo=github&logoColor=white" alt="YOLO"/></a>
@@ -107,5 +108,5 @@ Live snapshot: **6** followers · **1** following · **14** stars · synced `202
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/footer.svg?v=1796409018" width="100%" alt="footer"/>
+  <img src="https://raw.githubusercontent.com/OPX-Aminul/OPX-Aminul/main/assets/footer.svg?v=1796433989" width="100%" alt="footer"/>
 </p>
